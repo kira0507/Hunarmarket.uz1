@@ -1,0 +1,12 @@
+{
+  "title": "HunarMarket.uz",
+  "language": "uz",
+  "description": "Mahalliy ustalar, qishloq xo‘jaligi va AgroShop — bir platformada.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
